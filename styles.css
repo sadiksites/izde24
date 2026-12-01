@@ -551,7 +551,7 @@ main[data-view=home] .hints .pop-l{font-size:13px}
 .btn.otdam{display:flex;justify-content:center;width:100%;margin:4px 0 12px;font-size:16px;font-weight:700;padding:14px 12px}
 .otdam-r{display:flex;align-items:center;gap:10px;justify-content:space-between;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}.otdam-r small{display:block;color:#6b5e52;margin-top:2px}.otdam-r .btn{flex:none}
 
-.brand .logo-w{background:#fff;border-radius:12px;padding:4px 10px;display:flex;align-items:center;height:48px}.brand .logo-w img{height:40px;width:auto;display:block}
+.brand .logo-w{background:#fff;border-radius:12px;padding:4px 10px;display:flex;align-items:center;height:56px;flex:none}.brand .logo-w img{height:48px;width:auto;display:block}
 .city-hero{position:relative;border-radius:20px;overflow:hidden;margin:0 0 14px;min-height:170px}.city-hero .ch-img{width:100%;height:220px;object-fit:cover;display:block}
 .ch-ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;color:#fff;background:linear-gradient(180deg,rgba(15,90,43,.15),rgba(15,90,43,.85))}.ch-ov b{font-size:28px}.ch-ov span{font-size:17px}
 .city-about{display:grid;grid-template-columns:1fr;gap:12px;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;margin:16px 0}.city-about .ca-img{width:100%;height:220px;object-fit:cover;display:block}.city-about>div{padding:0 16px 12px}.city-about h2{color:#0f5a2b;margin:4px 0}
@@ -567,7 +567,7 @@ main[data-view=home] .hints .pop-l{font-size:13px}
 .langseg button{border:0;background:transparent;color:#fff;font:inherit;font-size:14px;font-weight:700;letter-spacing:.5px;min-width:42px;min-height:34px;padding:0 10px;border-radius:999px;cursor:pointer}
 .langseg button.on{background:#fff;color:#0f5a2b}
 .langseg button:focus-visible{outline:2px solid #fff;outline-offset:2px}
-@media (max-width:400px){.langseg button{min-width:36px;padding:0 7px;font-size:13px}.top .brand small{display:none}}
+@media (max-width:400px){.langseg button{min-width:36px;padding:0 7px;font-size:13px}.top .brand small{display:none}.brand .logo-w{height:48px;padding:3px 7px}.brand .logo-w img{height:42px}}
 /* chips-wrap-fix2: при мыши (любая ширина окна) ряды фильтров тоже переносятся; длинные email/примечания в телефонах не вылезают */
 @media (hover:hover) and (pointer:fine){.chips{flex-wrap:wrap;overflow-x:visible;margin:0;padding-left:0}}
 .phr-b{min-width:0;overflow-wrap:anywhere}

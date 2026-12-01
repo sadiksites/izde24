@@ -1,8 +1,8 @@
 // izde.kz — минимальный service worker: только оболочка сайта (HTML/CSS/JS/иконки).
 // Всё со своего домена — «сначала сеть», кэш только как запасной вариант без интернета.
 // Запросы к Supabase и другим доменам НЕ перехватываются и НЕ кэшируются. Админка не кэшируется.
-const CACHE = 'site-shell-v28';
-const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png'];
+const CACHE = 'site-shell-v29';
+const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/icon-maskable-512.png', '/apple-touch-icon.png', '/logo-wide.png', '/logo-wide.webp'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {}).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
@@ -14,7 +14,7 @@ self.addEventListener('fetch', e => {
   if (url.pathname.startsWith('/admin')) return;                   // админка — всегда из сети
   if (url.pathname === '/config.js') return;                       // настройки — всегда свежие, мимо SW
   if (url.pathname.startsWith('/t/')) return;                      // [siteU] копии фото — обычный HTTP-кэш браузера
-  if (!/(\.(html|css|js|png|jpg|webmanifest)|\/)$/.test(url.pathname)) return;
+  if (!/(\.(html|css|js|png|jpg|webp|webmanifest|ico)|\/)$/.test(url.pathname)) return;
   e.respondWith(fetch(req).then(res => {
     if (res.ok && res.type === 'basic') { const copy = res.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
     return res;

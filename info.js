@@ -1,4 +1,4 @@
-// izde.kz — «📞 Полезные телефоны / Пайдалы телефондар» (таблица phones, 21_growth.sql): экстренные службы, аварийные,
+// izde24.kz — «📞 Полезные телефоны / Пайдалы телефондар» (таблица phones, 21_growth.sql): экстренные службы, аварийные,
 const FREE_CHAT_I=((window.SITE_CONFIG||{}).contacts||{}).free_chat_url||(window.SITE_CONFIG||{}).free_chat_url||'';
 // ОСИ/КСК, участковый, акимат, ЦОН, поликлиника, школа, детсады. Список ведут админ и модератор в админке.
 // Подключается после app.js (использует window.SITE_APP).
@@ -44,7 +44,7 @@ function row(r){const wa=/^7\d{10}$/.test(r.wa||'')?r.wa:'';const note=L(r,'note
 function teamHtml(){const T=(window.SITE_CONFIG&&SITE_CONFIG.team)||[];if(!T.length)return '';const kz=A.lang()==='kz';
  return `<section class="phg"><h2>🌐 ${kz?'Сайт командасы':'Команда сайта'}</h2>${T.map(m=>`<article class="phr"><div class="phr-b"><b class="phr-t">${esc(m.name)}</b><small class="phr-n">${esc(kz?m.role_kz:m.role_ru)} · ${esc(m.email)}</small><a class="phr-num" href="tel:${esc(tel(m.phone))}">${esc(fmt(m.phone))}</a></div><div class="phr-a">${m.wa?`<a class="btn wa" href="https://wa.me/${esc(m.wa)}" target="_blank" rel="noopener">${A.WA_SVG}<span>WhatsApp</span></a>`:''}</div></article>`).join('')}</section>`}
 function view(){
- A.setMeta(t('phTitle')+' — izde.kz',t('phMenuD'));
+ A.setMeta(t('phTitle')+' — izde24.kz',t('phMenuD'));
  const groups=GR.map(([g,e])=>[g,e,PH.filter(r=>r.grp===g)]).filter(x=>x[2].length);
  A.app.innerHTML=`<div class="crumbs"><button class="back" onclick="location.hash='#/'" aria-label="${t('back')}">←</button><h1>📞 ${esc(t('phTitle'))}</h1></div>
  <p class="ph-intro">${esc(t('phIntro'))}</p>${teamHtml()}
