@@ -1,7 +1,7 @@
 // izde.kz — минимальный service worker: только оболочка сайта (HTML/CSS/JS/иконки).
 // Всё со своего домена — «сначала сеть», кэш только как запасной вариант без интернета.
 // Запросы к Supabase и другим доменам НЕ перехватываются и НЕ кэшируются. Админка не кэшируется.
-const CACHE = 'site-shell-v30';
+const CACHE = 'site-shell-v31';
 const SHELL = ['/', '/index.html', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/icon-maskable-512.png', '/apple-touch-icon.png', '/logo-wide.png', '/logo-wide.webp'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).catch(() => {}).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
