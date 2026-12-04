@@ -573,3 +573,12 @@ main[data-view=home] .hints .pop-l{font-size:13px}
 .phr-b{min-width:0;overflow-wrap:anywhere}
 @media (max-width:420px){.phr-num{font-size:17px;letter-spacing:0}}
 @media(max-width:299px){.phr-a{flex-direction:column}.phr-a .btn{flex:none}.phr-num{white-space:normal;overflow-wrap:anywhere}h1{overflow-wrap:anywhere}}
+
+/* Кнопка «Поделиться в WhatsApp»: всегда шлёт корень сайта https://izde24.kz */
+.top{flex-direction:column;align-items:stretch;gap:8px}
+.top-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.wa-site-share{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--wa);color:#fff;font-weight:700;font-size:15px;line-height:1.2;text-decoration:none;min-height:42px;border-radius:12px;padding:8px 12px;box-shadow:0 2px 8px rgba(0,0,0,.18);width:100%;max-width:640px;margin:0 auto;box-sizing:border-box}
+.wa-site-share svg{width:20px;height:20px;flex:none}
+.wa-site-share:active{opacity:.92}
+@media(max-width:400px){.wa-site-share{font-size:14px;min-height:40px;gap:6px;padding:7px 10px}}
+.top{padding-bottom:10px}
